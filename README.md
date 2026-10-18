@@ -40,7 +40,7 @@ A Fairstone Prize-winning health and habit platform covering workouts, meals, co
 
 ## Recognition
 
-- BCS Prize for Outstanding Performance - among the School of Computing's top three graduates
+- BCS Prize for Outstanding Performance - among the School of Computing's top five graduates
 - Neptune North Prize for Best Student in Stage 2 in the School of Computing - ranked first across all second-year cohorts
 - Fairstone Prize for Best Software Engineering Project Across Stage 2 in the School of Computing
 - First-Class BSc Computer Science from Newcastle University
