@@ -1,51 +1,75 @@
-<p align="center">
-  <img src="./assets/profile-banner.svg" alt="Anthony Mikhaiel - Software Engineer focused on backend systems and platform engineering" width="100%">
-</p>
-
+<h1 align="center">Anthony Mikhaiel</h1>
+<p align="center"><strong>Software Engineer | Researcher | Formal Verification</strong></p>
 <p align="center">
   <a href="https://www.linkedin.com/in/anthony-mikhaiel/"><img src="https://img.shields.io/badge/LinkedIn-Anthony_Mikhaiel-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:anthony.mikhaiel25@gmail.com"><img src="https://img.shields.io/badge/Email-anthony.mikhaiel25%40gmail.com-334155?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email Anthony Mikhaiel"></a>
 </p>
 
-`Go` · `Python` · `Kubernetes` · `PostgreSQL` · `Redis` · `Kafka` · `gRPC`
+I'm a First-Class Computer Science graduate from Newcastle University (82.8% overall) and a former Junior Software Engineer at Exness. My experience spans backend engineering, distributed systems and performance optimisation. I am particularly interested in formal verification and its application to safety-critical software.
 
-I'm a First-Class Computer Science graduate from Newcastle University and a former Junior Software Engineer at Exness. I enjoy turning reliability and performance problems into backend systems that are observable, resilient, and simple to operate.
+## Research
+
+### [Evaluating Post-Quantum and Hybrid Signatures for Blockchains: Performance, Storage and Ledger Growth](https://arxiv.org/abs/2611.34229)
+
+**arXiv preprint · November 2026**
+
+An extension of my undergraduate dissertation, supervised by Dr Essam Ghadafi, evaluating the computational and storage costs of transitioning blockchain systems to post-quantum signatures.
+
+- Developed a simulated blockchain framework and conducted experiments across 13 classical, post-quantum and hybrid signature configurations
+- Evaluated ECDSA, ML-DSA, Falcon and SLH-DSA, including multiple security levels and hybrid configurations
+- Estimated computational and storage implications across five major blockchain ledgers
+- Identified storage as the main migration cost in the evaluated configurations: Falcon-512 verified about as fast as ECDSA but would have made the five historical ledgers 79–229% larger
 
 ## Experience
 
-### Junior Software Engineer · Exness
+### Junior Software Engineer Intern · Exness
 
-- Built and productionised a Go analytics service with 40+ analytical queries, Grafana dashboards, API workers, and a JWT-secured reverse proxy
-- Reduced CPU usage in a critical billing service by 50% by removing legacy authentication bottlenecks
-- Delivered 9 zero-downtime deployments across billing, API gateway, proxy, and asynchronous routing services
-- Worked with Kubernetes, Docker, Kafka, ClickHouse, gRPC/Protobuf, Argo CD, Grafana, and CI/CD
+June–September 2026 · Cyprus
 
-## Selected work
+- Independently migrated six live client-facing services from legacy Warp deployments to CommonPipeline using Kubernetes, Helm/CommonChart and GitLab CI/CD, delivering 15 successful production releases
+- Built a reusable AI-assisted migration skill that generates and validates Helm/CommonChart configurations, reducing developer involvement from up to two weeks to approximately one hour per migration; adopted across three or more engineering teams
+- Extended the company-wide CommonChart with tested sidecar support, enabling sidecar-based services to migrate to CommonPipeline
+- Reduced production log volume in a billing-processing service by approximately 70%, retaining full logging in test environments
+- Extended the team's service template with optional worker-deployment generation, automating application, Helm and GitLab CI/CD configuration
+
+### Junior Software Engineer Intern · Exness
+
+June–September 2025 · Cyprus
+
+- Independently developed and production-deployed a Go-based Google Meet analytics platform with 40+ analytical queries, Grafana dashboards, Google and HiBob API workers and a JWT-secured reverse proxy; collaborated with a business analyst and presented the platform to executives for company-wide adoption
+- Reduced CPU usage in a critical billing service by 50% by identifying and eliminating legacy authentication bottlenecks
+- Modernised legacy logging libraries to enable automatic request and trace ID logging, and developed tested internal gRPC/Protobuf APIs supporting millions of daily trades using Go, Kafka and ClickHouse
+- Optimised SQL queries that previously took over 20 minutes to execute, reducing execution times to seconds
+- Delivered nine zero-downtime production deployments across billing, API gateway, proxy and asynchronous routing services
+
+## Selected projects
 
 ### [ParQ](https://github.com/tonymich25/ParQ)
 
-A production-deployed parking reservation platform designed for Cyprus, with live availability, secure payments, and fault-tolerant booking workflows.
+A production-deployed parking reservation platform designed for Cyprus, with live availability, secure payments and fault-tolerant booking workflows.
 
-- Prevents double bookings across multiple instances with Redis atomic locking, Lua scripts, and PostgreSQL constraints
+- Prevents double bookings across multiple instances with Redis atomic locking, Lua scripts and PostgreSQL constraints
 - Maintains real-time updates during Redis outages through PostgreSQL-backed persistence and emission workers
-- Uses idempotent Stripe payment flows, expiring reservations, Socket.IO, and Mapbox
-- Runs on Google Kubernetes Engine with NGINX Ingress, TLS, Vault, health checks, and structured logging
+- Uses idempotent Stripe payment flows, expiring reservations, Socket.IO and Mapbox
+- Runs on Google Kubernetes Engine with NGINX Ingress, TLS, Vault, health checks and structured logging
 
 ### [HelpMyHealth](https://github.com/tonymich25/Team42_CSC2033_HelpMyHealth)
 
-A Fairstone Prize-winning health and habit platform covering workouts, meals, communities, analytics, account security, and access control.
+A Fairstone Prize-winning health and habit platform covering workouts, meals, communities, analytics, account security and access control.
 
 - Led and coordinated a seven-person team over four months
-- Implemented MFA, Argon2 password hashing, and role-based access control
+- Implemented MFA, Argon2 password hashing and role-based access control
 
-## Recognition
+## Education & recognition
 
-- BCS Prize for Outstanding Performance - among the School of Computing's top five graduates
-- Neptune North Prize for Best Student in Stage 2 in the School of Computing - ranked first across all second-year cohorts
-- Fairstone Prize for Best Software Engineering Project Across Stage 2 in the School of Computing
-- First-Class BSc Computer Science from Newcastle University
+**BSc Computer Science, Newcastle University** · First-Class Honours (82.8%) · 2026
 
-## Toolbox
+- **BCS Prize for Outstanding Performance** – among the School of Computing's top five final-stage students
+- **Neptune North Prize for Best Student in Stage 2** – ranked first across the School of Computing's second-year cohorts
+- **Fairstone Prize** – best Stage 2 software engineering project (team award)
+- **ETEK honorary distinction in Computing** – national recognition for academic performance in Computing (2022)
+
+## Technical skills
 
 | Area | Technologies |
 | --- | --- |
