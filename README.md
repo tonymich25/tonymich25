@@ -15,10 +15,8 @@ I'm a First-Class Computer Science graduate from Newcastle University (82.8% ove
 
 An extension of my undergraduate dissertation, supervised by Dr Essam Ghadafi, evaluating the computational and storage costs of transitioning blockchain systems to post-quantum signatures.
 
-- Developed a simulated blockchain framework and conducted experiments across 13 classical, post-quantum and hybrid signature configurations
-- Evaluated ECDSA, ML-DSA, Falcon and SLH-DSA, including multiple security levels and hybrid configurations
-- Estimated computational and storage implications across five major blockchain ledgers
-- Identified storage as the main migration cost in the evaluated configurations: Falcon-512 verified about as fast as ECDSA but would have made the five historical ledgers 79–229% larger
+- Extended the blockchain benchmarking framework developed for my undergraduate dissertation to evaluate 13 classical, post-quantum and hybrid signature configurations, incorporating higher security levels and hash-based cryptography, and conducted 260 controlled benchmark runs to assess performance and storage trade-offs.
+- Developed quantitative models using empirical measurements and real-world data from five major public blockchains to estimate computational workloads, annual signature storage, historical ledger sizes and block-level signature payloads, identifying storage overhead and protocol-level constraints as key migration challenges, with even Falcon-512 projected to have resulted in historical ledgers 79–229% larger.
 
 ## Experience
 
@@ -76,9 +74,9 @@ A Fairstone Prize-winning health and habit platform covering workouts, meals, co
 | Programming | Go, Python, Java, JavaScript, C, C++, SQL, Bash |
 | Backend | FastAPI, Flask, REST, WebSockets, Socket.IO, gRPC/Protobuf |
 | Data & messaging | PostgreSQL, Redis, Lua, ClickHouse, Kafka, MongoDB |
-| Platform | Kubernetes, GKE, Docker, NGINX, Argo CD, Vault, CI/CD |
+| Platform | Kubernetes, GKE, Helm, Docker, NGINX, Argo CD, Vault, CI/CD |
 | Security & reliability | JWT, TLS, Argon2, idempotency, health checks, structured logging |
-| Observability & delivery | Grafana, Sentry, unit and integration testing, Agile/Scrum |
+| Observability & delivery | Grafana, Graylog, Pyroscope, Sentry, unit and integration testing, Agile/Scrum |
 
 ## Beyond code
 
